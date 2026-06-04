@@ -1,0 +1,538 @@
+,category,title,rating,price
+0,Books,A Light in the Attic,Three,£51.77
+1,Books,Tipping the Velvet,One,£53.74
+2,Books,Soumission,One,£50.10
+3,Books,Sharp Objects,Four,£47.82
+4,Books,Sapiens: A Brief History of Humankind,Five,£54.23
+5,Books,The Requiem Red,One,£22.65
+6,Books,The Dirty Little Secrets of Getting Your Dream Job,Four,£33.34
+7,Books,"The Coming Woman: A Novel Based on the Life of the Infamous Feminist, Victoria Woodhull",Three,£17.93
+8,Books,The Boys in the Boat: Nine Americans and Their Epic Quest for Gold at the 1936 Berlin Olympics,Four,£22.60
+9,Books,The Black Maria,One,£52.15
+10,Books,"Starving Hearts (Triangular Trade Trilogy, #1)",Two,£13.99
+11,Books,Shakespeare's Sonnets,Four,£20.66
+12,Books,Set Me Free,Five,£17.46
+13,Books,Scott Pilgrim's Precious Little Life (Scott Pilgrim #1),Five,£52.29
+14,Books,Rip it Up and Start Again,Five,£35.02
+15,Books,"Our Band Could Be Your Life: Scenes from the American Indie Underground, 1981-1991",Three,£57.25
+16,Books,Olio,One,£23.88
+17,Books,Mesaerion: The Best Science Fiction Stories 1800-1849,One,£37.59
+18,Books,Libertarianism for Beginners,Two,£51.33
+19,Books,It's Only the Himalayas,Two,£45.17
+20,Travel,It's Only the Himalayas,Two,£45.17
+21,Travel,Full Moon over Noah’s Ark: An Odyssey to Mount Ararat and Beyond,Four,£49.43
+22,Travel,See America: A Celebration of Our National Parks & Treasured Sites,Three,£48.87
+23,Travel,Vagabonding: An Uncommon Guide to the Art of Long-Term World Travel,Two,£36.94
+24,Travel,Under the Tuscan Sun,Three,£37.33
+25,Travel,A Summer In Europe,Two,£44.34
+26,Travel,The Great Railway Bazaar,One,£30.54
+27,Travel,A Year in Provence (Provence #1),Four,£56.88
+28,Travel,The Road to Little Dribbling: Adventures of an American in Britain (Notes From a Small Island #2),One,£23.21
+29,Travel,Neither Here nor There: Travels in Europe,Three,£38.95
+30,Travel,"1,000 Places to See Before You Die",Five,£26.08
+31,Mystery,Sharp Objects,Four,£47.82
+32,Mystery,"In a Dark, Dark Wood",One,£19.63
+33,Mystery,The Past Never Ends,Four,£56.50
+34,Mystery,A Murder in Time,One,£16.64
+35,Mystery,The Murder of Roger Ackroyd (Hercule Poirot #4),Four,£44.10
+36,Mystery,The Last Mile (Amos Decker #2),Two,£54.21
+37,Mystery,That Darkness (Gardiner and Renner #1),One,£13.92
+38,Mystery,Tastes Like Fear (DI Marnie Rome #3),One,£10.69
+39,Mystery,A Time of Torment (Charlie Parker #14),Five,£48.35
+40,Mystery,A Study in Scarlet (Sherlock Holmes #1),Two,£16.73
+41,Mystery,Poisonous (Max Revere Novels #3),Three,£26.80
+42,Mystery,Murder at the 42nd Street Library (Raymond Ambler #1),Four,£54.36
+43,Mystery,Most Wanted,Three,£35.28
+44,Mystery,Hide Away (Eve Duncan #20),One,£11.84
+45,Mystery,Boar Island (Anna Pigeon #19),Three,£59.48
+46,Mystery,The Widow,Two,£27.26
+47,Mystery,Playing with Fire,Three,£13.71
+48,Mystery,What Happened on Beale Street (Secrets of the South Mysteries #2),Five,£25.37
+49,Mystery,The Bachelor Girl's Guide to Murder (Herringford and Watts Mysteries #1),Five,£52.30
+50,Mystery,Delivering the Truth (Quaker Midwife Mystery #1),Four,£20.89
+51,Historical Fiction,Tipping the Velvet,One,£53.74
+52,Historical Fiction,Forever and Forever: The Courtship of Henry Longfellow and Fanny Appleton,Three,£29.69
+53,Historical Fiction,A Flight of Arrows (The Pathfinders #2),Five,£55.53
+54,Historical Fiction,The House by the Lake,One,£36.95
+55,Historical Fiction,Mrs. Houdini,Five,£30.25
+56,Historical Fiction,The Marriage of Opposites,Four,£28.08
+57,Historical Fiction,Glory over Everything: Beyond The Kitchen House,Three,£45.84
+58,Historical Fiction,"Love, Lies and Spies",Two,£20.55
+59,Historical Fiction,A Paris Apartment,Four,£39.01
+60,Historical Fiction,Lilac Girls,Two,£17.28
+61,Historical Fiction,The Constant Princess (The Tudor Court #1),Three,£16.62
+62,Historical Fiction,The Invention of Wings,One,£37.34
+63,Historical Fiction,World Without End (The Pillars of the Earth #2),Four,£32.97
+64,Historical Fiction,The Passion of Dolssa,Five,£28.32
+65,Historical Fiction,Girl With a Pearl Earring,One,£26.77
+66,Historical Fiction,Voyager (Outlander #3),Five,£21.07
+67,Historical Fiction,The Red Tent,Five,£35.66
+68,Historical Fiction,The Last Painting of Sara de Vos,Two,£55.55
+69,Historical Fiction,The Guernsey Literary and Potato Peel Pie Society,One,£49.53
+70,Historical Fiction,Girl in the Blue Coat,Two,£46.83
+71,Sequential Art,Scott Pilgrim's Precious Little Life (Scott Pilgrim #1),Five,£52.29
+72,Sequential Art,Tsubasa: WoRLD CHRoNiCLE 2 (Tsubasa WoRLD CHRoNiCLE #2),One,£16.28
+73,Sequential Art,This One Summer,Four,£19.49
+74,Sequential Art,The Nameless City (The Nameless City #1),Four,£38.16
+75,Sequential Art,"Saga, Volume 5 (Saga (Collected Editions) #5)",Two,£51.04
+76,Sequential Art,"Rat Queens, Vol. 3: Demons (Rat Queens (Collected Editions) #11-15)",Three,£50.40
+77,Sequential Art,"Princess Jellyfish 2-in-1 Omnibus, Vol. 01 (Princess Jellyfish 2-in-1 Omnibus #1)",Five,£13.61
+78,Sequential Art,"Pop Gun War, Volume 1: Gift",One,£18.97
+79,Sequential Art,Patience,Three,£10.16
+80,Sequential Art,"Outcast, Vol. 1: A Darkness Surrounds Him (Outcast #1)",Four,£15.44
+81,Sequential Art,orange: The Complete Collection 1 (orange: The Complete Collection #1),One,£48.41
+82,Sequential Art,"Lumberjanes, Vol. 2: Friendship to the Max (Lumberjanes #5-8)",Two,£46.91
+83,Sequential Art,"Lumberjanes, Vol. 1: Beware the Kitten Holy (Lumberjanes #1-4)",Three,£45.61
+84,Sequential Art,Lumberjanes Vol. 3: A Terrible Plan (Lumberjanes #9-12),Two,£19.92
+85,Sequential Art,"I Hate Fairyland, Vol. 1: Madly Ever After (I Hate Fairyland (Compilations) #1-5)",Two,£29.17
+86,Sequential Art,I am a Hero Omnibus Volume 1,Three,£54.63
+87,Sequential Art,"Giant Days, Vol. 2 (Giant Days #5-8)",Two,£22.11
+88,Sequential Art,Danganronpa Volume 1,Four,£51.99
+89,Sequential Art,"Codename Baboushka, Volume 1: The Conclave of Death",Four,£36.72
+90,Sequential Art,Camp Midnight,Four,£17.08
+91,Classics,The Secret Garden,Four,£15.08
+92,Classics,The Metamorphosis,One,£28.58
+93,Classics,The Pilgrim's Progress,Two,£50.26
+94,Classics,The Hound of the Baskervilles (Sherlock Holmes #5),Two,£14.82
+95,Classics,Little Women (Little Women #1),Four,£28.07
+96,Classics,Gone with the Wind,Three,£32.49
+97,Classics,Candide,Three,£58.63
+98,Classics,Animal Farm,Three,£57.22
+99,Classics,Wuthering Heights,Three,£17.73
+100,Classics,The Picture of Dorian Gray,Two,£29.70
+101,Classics,The Complete Stories and Poems (The Works of Edgar Allan Poe [Cameo Edition]),Four,£26.78
+102,Classics,Beowulf,Two,£38.35
+103,Classics,And Then There Were None,Two,£35.01
+104,Classics,The Story of Hong Gildong,Four,£43.19
+105,Classics,The Little Prince,Two,£45.42
+106,Classics,Sense and Sensibility,One,£37.46
+107,Classics,Of Mice and Men,Two,£47.11
+108,Classics,Emma,Two,£32.93
+109,Classics,Alice in Wonderland (Alice's Adventures in Wonderland #1),One,£55.53
+110,Philosophy,Sophie's World,Five,£15.94
+111,Philosophy,The Death of Humanity: and the Case for Life,Four,£58.11
+112,Philosophy,The Stranger,Four,£17.44
+113,Philosophy,Proofs of God: Classical Arguments from Tertullian to Barth,One,£54.21
+114,Philosophy,Kierkegaard: A Christian Missionary to Christians,One,£47.13
+115,Philosophy,"At The Existentialist Café: Freedom, Being, and apricot cocktails with: Jean-Paul Sartre, Simone de Beauvoir, Albert Camus, Martin Heidegger, Edmund Husserl, Karl Jaspers, Maurice Merleau-Ponty and others",Five,£29.93
+116,Philosophy,Critique of Pure Reason,One,£20.75
+117,Philosophy,"Run, Spot, Run: The Ethics of Keeping Pets",One,£20.02
+118,Philosophy,The Nicomachean Ethics,One,£36.34
+119,Philosophy,Meditations,Two,£25.89
+120,Philosophy,Beyond Good and Evil,One,£43.38
+121,Romance,Chase Me (Paris Nights #2),Five,£25.27
+122,Romance,Black Dust,Five,£34.53
+123,Romance,Her Backup Boyfriend (The Sorensen Family #1),One,£33.97
+124,Romance,First and First (Five Boroughs #3),Four,£15.97
+125,Romance,Fifty Shades Darker (Fifty Shades #2),One,£21.96
+126,Romance,The Wedding Dress,One,£24.12
+127,Romance,Suddenly in Love (Lake Haven #1),Two,£55.99
+128,Romance,Something More Than This,Four,£16.24
+129,Romance,Doing It Over (Most Likely To #1),Three,£35.61
+130,Romance,The Wedding Pact (The O'Malleys #2),Three,£32.61
+131,Romance,Hold Your Breath (Search and Rescue #1),One,£28.82
+132,Romance,Dirty (Dive Bar #1),Four,£40.83
+133,Romance,Take Me Home Tonight (Rock Star Romance #3),Three,£53.98
+134,Romance,Off the Hook (Fishing for Trouble #1),Three,£47.67
+135,Romance,A Gentleman's Position (Society of Gentlemen #3),Five,£14.75
+136,Romance,"Sit, Stay, Love",Three,£20.90
+137,Romance,A Girl's Guide to Moving On (New Beginnings #2),One,£31.30
+138,Romance,The Perfect Play (Play by Play #1),Three,£59.99
+139,Romance,Dark Lover (Black Dagger Brotherhood #1),One,£12.87
+140,Romance,Changing the Game (Play by Play #2),Three,£13.38
+141,Womens Fiction,I Had a Nice Time And Other Lies...: How to find love & sh*t like that,Four,£57.36
+142,Womens Fiction,Will You Won't You Want Me?,Three,£13.86
+143,Womens Fiction,Keep Me Posted,Four,£20.46
+144,Womens Fiction,Grey (Fifty Shades #4),Four,£48.49
+145,Womens Fiction,Meternity,Three,£43.58
+146,Womens Fiction,Some Women,Five,£13.73
+147,Womens Fiction,Shopaholic Ties the Knot (Shopaholic #3),Five,£48.39
+148,Womens Fiction,Can You Keep a Secret?,One,£21.94
+149,Womens Fiction,Twenties Girl,Two,£42.80
+150,Womens Fiction,The Undomestic Goddess,Four,£45.75
+151,Womens Fiction,The Nanny Diaries (Nanny #1),Five,£52.53
+152,Womens Fiction,The Devil Wears Prada (The Devil Wears Prada #1),One,£44.29
+153,Womens Fiction,Something Borrowed (Darcy & Rachel #1),Five,£48.96
+154,Womens Fiction,Something Blue (Darcy & Rachel #2),One,£54.62
+155,Womens Fiction,I've Got Your Number,One,£19.69
+156,Womens Fiction,The Edge of Reason (Bridget Jones #2),Four,£19.18
+157,Womens Fiction,Bridget Jones's Diary (Bridget Jones #1),One,£29.82
+158,Fiction,Soumission,One,£50.10
+159,Fiction,Private Paris (Private #10),Five,£47.61
+160,Fiction,"We Love You, Charlie Freeman",Five,£50.27
+161,Fiction,Thirst,Five,£17.27
+162,Fiction,The Murder That Never Was (Forensic Instincts #5),Three,£54.11
+163,Fiction,Tuesday Nights in 1980,Two,£21.04
+164,Fiction,The Vacationers,Four,£42.15
+165,Fiction,The Regional Office Is Under Attack!,Five,£51.36
+166,Fiction,Finders Keepers (Bill Hodges Trilogy #2),Five,£53.53
+167,Fiction,The Time Keeper,Five,£27.88
+168,Fiction,The Testament of Mary,Four,£52.67
+169,Fiction,The First Hostage (J.B. Collins #2),Three,£25.85
+170,Fiction,Take Me with You,Three,£45.21
+171,Fiction,Still Life with Bread Crumbs,Three,£26.41
+172,Fiction,Shtum,Four,£55.84
+173,Fiction,My Name Is Lucy Barton,One,£41.56
+174,Fiction,My Mrs. Brown,Three,£24.48
+175,Fiction,Mr. Mercedes (Bill Hodges Trilogy #1),One,£28.90
+176,Fiction,I Am Pilgrim (Pilgrim #1),Four,£10.60
+177,Fiction,Eligible (The Austen Project #4),Three,£27.09
+178,Childrens,Birdsong: A Story in Pictures,Three,£54.64
+179,Childrens,The Bear and the Piano,One,£36.89
+180,Childrens,The Secret of Dreadwillow Carse,One,£56.13
+181,Childrens,The White Cat and the Monk: A Retelling of the Poem “Pangur Bán”,Four,£58.08
+182,Childrens,Little Red,Three,£13.47
+183,Childrens,Walt Disney's Alice in Wonderland,Five,£12.96
+184,Childrens,Twenty Yawns,Two,£22.08
+185,Childrens,Rain Fish,Three,£23.57
+186,Childrens,Once Was a Time,Two,£18.28
+187,Childrens,Luis Paints the World,Three,£53.95
+188,Childrens,Nap-a-Roo,One,£25.08
+189,Childrens,The Whale,Four,£35.96
+190,Childrens,"Shrunken Treasures: Literary Classics, Short, Sweet, and Silly",Three,£52.87
+191,Childrens,Raymie Nightingale,Two,£34.41
+192,Childrens,Playing from the Heart,One,£32.38
+193,Childrens,Maybe Something Beautiful: How Art Transformed a Neighborhood,One,£22.54
+194,Childrens,The Wild Robot,Three,£56.07
+195,Childrens,The Thing About Jellyfish,One,£48.77
+196,Childrens,The Lonely Ones,Five,£43.59
+197,Childrens,The Day the Crayons Came Home (Crayons),Five,£26.33
+198,Religion,"Don't Be a Jerk: And Other Practical Advice from Dogen, Japan's Greatest Zen Master",Two,£37.97
+199,Religion,You Are What You Love: The Spiritual Power of Habit,Four,£21.87
+200,Religion,God: The Most Unpleasant Character in All Fiction,Five,£30.03
+201,Religion,The Book of Mormon,Three,£24.57
+202,Religion,"A History of God: The 4,000-Year Quest of Judaism, Christianity, and Islam",One,£27.62
+203,Religion,The Bhagavad Gita,Three,£57.49
+204,Religion,Choosing Our Religion: The Spiritual Lives of America's Nones,Four,£28.42
+205,Nonfiction,Worlds Elsewhere: Journeys Around Shakespeare’s Globe,Five,£40.30
+206,Nonfiction,The Five Love Languages: How to Express Heartfelt Commitment to Your Mate,Three,£31.05
+207,Nonfiction,Reasons to Stay Alive,Two,£26.41
+208,Nonfiction,#HigherSelfie: Wake Up Your Life. Free Your Soul. Find Your Tribe.,Five,£23.11
+209,Nonfiction,"Unseen City: The Majesty of Pigeons, the Discreet Charm of Snails & Other Wonders of the Urban Wilderness",Four,£44.18
+210,Nonfiction,Throwing Rocks at the Google Bus: How Growth Became the Enemy of Prosperity,Three,£31.12
+211,Nonfiction,The Life-Changing Magic of Tidying Up: The Japanese Art of Decluttering and Organizing,Three,£16.77
+212,Nonfiction,The Gutsy Girl: Escapades for Your Life of Epic Adventure,One,£37.13
+213,Nonfiction,The Electric Pencil: Drawings from Inside State Hospital No. 3,One,£56.06
+214,Nonfiction,Spark Joy: An Illustrated Master Class on the Art of Organizing and Tidying Up,Four,£41.83
+215,Nonfiction,Reskilling America: Learning to Labor in the Twenty-First Century,Two,£19.83
+216,Nonfiction,In the Country We Love: My Family Divided,Four,£22.00
+217,Nonfiction,Everydata: The Misinformation Hidden in the Little Data You Consume Every Day,Two,£54.35
+218,Nonfiction,Call the Nurse: True Stories of a Country Nurse on a Scottish Isle,Five,£29.14
+219,Nonfiction,Algorithms to Live By: The Computer Science of Human Decisions,One,£30.81
+220,Nonfiction,The Power of Now: A Guide to Spiritual Enlightenment,Two,£43.54
+221,Nonfiction,The Omnivore's Dilemma: A Natural History of Four Meals,Two,£38.21
+222,Nonfiction,The Genius of Birds,One,£17.24
+223,Nonfiction,The Artist's Way: A Spiritual Path to Higher Creativity,Five,£38.49
+224,Nonfiction,So You've Been Publicly Shamed,Two,£12.23
+225,Music,Rip it Up and Start Again,Five,£35.02
+226,Music,"Our Band Could Be Your Life: Scenes from the American Indie Underground, 1981-1991",Three,£57.25
+227,Music,How Music Works,Two,£37.32
+228,Music,Love Is a Mix Tape (Music #1),One,£18.03
+229,Music,Please Kill Me: The Uncensored Oral History of Punk,Four,£31.19
+230,Music,Kill 'Em and Leave: Searching for James Brown and the American Soul,Five,£45.05
+231,Music,"Chronicles, Vol. 1",Two,£52.60
+232,Music,This Is Your Brain on Music: The Science of a Human Obsession,One,£38.40
+233,Music,"Orchestra of Exiles: The Story of Bronislaw Huberman, the Israel Philharmonic, and the One Thousand Jews He Saved from Nazi Horrors",Three,£12.36
+234,Music,No One Here Gets Out Alive,Five,£20.02
+235,Music,Life,Five,£31.58
+236,Music,Old Records Never Die: One Man's Quest for His Vinyl and His Past,Two,£55.66
+237,Music,Forever Rockers (The Rocker #12),Three,£28.80
+238,Default,"The Coming Woman: A Novel Based on the Life of the Infamous Feminist, Victoria Woodhull",Three,£17.93
+239,Default,The Boys in the Boat: Nine Americans and Their Epic Quest for Gold at the 1936 Berlin Olympics,Four,£22.60
+240,Default,"Starving Hearts (Triangular Trade Trilogy, #1)",Two,£13.99
+241,Default,America's Cradle of Quarterbacks: Western Pennsylvania's Football Factory from Johnny Unitas to Joe Montana,Three,£22.50
+242,Default,Aladdin and His Wonderful Lamp,Three,£53.13
+243,Default,Penny Maybe,Three,£33.29
+244,Default,Maude (1883-1993):She Grew Up with the country,Two,£18.02
+245,Default,"The Inefficiency Assassin: Time Management Tactics for Working Smarter, Not Longer",Five,£20.59
+246,Default,Soul Reader,Two,£39.58
+247,Default,Bossypants,Two,£49.46
+248,Default,A World of Flavor: Your Gluten Free Passport,One,£42.95
+249,Default,"A Piece of Sky, a Grain of Rice: A Memoir in Four Meditations",Five,£56.76
+250,Default,Tracing Numbers on a Train,Three,£41.60
+251,Default,Thirteen Reasons Why,One,£52.72
+252,Default,The Secret (The Secret #1),Four,£27.37
+253,Default,The Psychopath Test: A Journey Through the Madness Industry,Two,£36.00
+254,Default,The Kite Runner,Four,£41.82
+255,Default,The Girl on the Train,Two,£55.02
+256,Default,The Emerald Mystery,Two,£23.15
+257,Default,The Bridge to Consciousness: I'm Writing the Bridge Between Science and Our Old and New Beliefs.,Three,£32.00
+258,Science Fiction,Mesaerion: The Best Science Fiction Stories 1800-1849,One,£37.59
+259,Science Fiction,Join,Five,£35.67
+260,Science Fiction,"William Shakespeare's Star Wars: Verily, A New Hope (William Shakespeare's Star Wars #4)",Four,£43.30
+261,Science Fiction,The Project,One,£10.65
+262,Science Fiction,Soft Apocalypse,Two,£26.12
+263,Science Fiction,Sleeping Giants (Themis Files #1),One,£48.74
+264,Science Fiction,Arena,Four,£21.36
+265,Science Fiction,Foundation (Foundation (Publication Order) #1),One,£32.42
+266,Science Fiction,The Restaurant at the End of the Universe (Hitchhiker's Guide to the Galaxy #2),One,£10.92
+267,Science Fiction,Ready Player One,Four,£19.07
+268,Science Fiction,"Life, the Universe and Everything (Hitchhiker's Guide to the Galaxy #3)",Two,£33.26
+269,Science Fiction,Dune (Dune #1),One,£54.86
+270,Science Fiction,Do Androids Dream of Electric Sheep? (Blade Runner #1),One,£51.48
+271,Science Fiction,Three Wishes (River of Time: California #1),Two,£44.18
+272,Science Fiction,The Last Girl (The Dominion Trilogy #1),Two,£36.26
+273,Science Fiction,Having the Barbarian's Baby (Ice Planet Barbarians #7.5),Four,£34.96
+274,Sports and Games,The Book of Basketball: The NBA According to The Sports Guy,Five,£44.84
+275,Sports and Games,"Friday Night Lights: A Town, a Team, and a Dream",Three,£51.22
+276,Sports and Games,Sugar Rush (Offensive Line #2),One,£24.42
+277,Sports and Games,Settling the Score (The Summer Games #1),Two,£44.91
+278,Sports and Games,Icing (Aces Hockey #2),Four,£40.44
+279,Add a comment,The Torch Is Passed: A Harding Family Story,One,£19.09
+280,Add a comment,"The Mindfulness and Acceptance Workbook for Anxiety: A Guide to Breaking Free from Anxiety, Phobias, and Worry Using Acceptance and Commitment Therapy",Four,£23.89
+281,Add a comment,The Art Forger,Three,£40.76
+282,Add a comment,On a Midnight Clear,Three,£14.07
+283,Add a comment,Judo: Seven Steps to Black Belt (an Introductory Guide for Beginners),Two,£53.90
+284,Add a comment,"Shobu Samurai, Project Aryoku (#3)",Three,£29.06
+285,Add a comment,Modern Romance,Five,£28.26
+286,Add a comment,The White Queen (The Cousins' War #1),Five,£25.91
+287,Add a comment,The Song of Achilles,Five,£37.40
+288,Add a comment,The Immortal Life of Henrietta Lacks,Two,£40.67
+289,Add a comment,The Dovekeepers,One,£48.78
+290,Add a comment,More Than Music (Chasing the Dream #1),Two,£37.61
+291,Add a comment,Code Name Verity (Code Name Verity #1),Four,£22.13
+292,Add a comment,Cell,Four,£20.29
+293,Add a comment,Angels Walking (Angels Walking #1),Two,£34.20
+294,Add a comment,"A Series of Catastrophes and Miracles: A True Story of Love, Science, and Cancer",Two,£56.48
+295,Add a comment,A People's History of the United States,Two,£40.79
+296,Add a comment,A Brush of Wings (Angels Walking #3),One,£55.51
+297,Add a comment,Rook,Four,£37.86
+298,Add a comment,The Midnight Watch: A Novel of the Titanic and the Californian,One,£26.20
+299,Fantasy,Unicorn Tracks,Three,£18.78
+300,Fantasy,"Saga, Volume 6 (Saga (Collected Editions) #6)",Three,£25.02
+301,Fantasy,Princess Between Worlds (Wide-Awake Princess #5),Five,£13.34
+302,Fantasy,Masks and Shadows,Two,£56.40
+303,Fantasy,Crown of Midnight (Throne of Glass #2),Three,£43.29
+304,Fantasy,"Avatar: The Last Airbender: Smoke and Shadow, Part 3 (Smoke and Shadow #3)",Two,£28.09
+305,Fantasy,A Court of Thorns and Roses (A Court of Thorns and Roses #1),One,£52.37
+306,Fantasy,Throne of Glass (Throne of Glass #1),Three,£35.07
+307,Fantasy,The Glittering Court (The Glittering Court #1),One,£44.28
+308,Fantasy,Hollow City (Miss Peregrine’s Peculiar Children #2),One,£42.98
+309,Fantasy,The Star-Touched Queen,Five,£46.02
+310,Fantasy,The Hidden Oracle (The Trials of Apollo #1),Two,£52.26
+311,Fantasy,The Bane Chronicles (The Bane Chronicles #1-11),Four,£44.73
+312,Fantasy,Island of Dragons (Unwanteds #7),One,£29.65
+313,Fantasy,Demigods & Magicians: Percy and Annabeth Meet the Kanes (Percy Jackson & Kane Chronicles Crossover #1-3),Five,£37.51
+314,Fantasy,City of Glass (The Mortal Instruments #3),Four,£56.02
+315,Fantasy,Searching for Meaning in Gailana,One,£38.73
+316,Fantasy,The Star-Touched Queen,Five,£32.30
+317,Fantasy,A Shard of Ice (The Black Symphony Saga #1),Three,£56.63
+318,Fantasy,King's Folly (The Kinsman Chronicles #1),Five,£39.61
+319,New Adult,Without Borders (Wanderlove #1),Two,£45.07
+320,New Adult,The Mistake (Off-Campus #2),Three,£43.29
+321,New Adult,The Matchmaker's Playbook (Wingmen Inc. #1),One,£55.85
+322,New Adult,The Hook Up (Game On #1),Five,£36.29
+323,New Adult,Shameless,Three,£58.35
+324,New Adult,Off Sides (Off #1),Five,£39.45
+325,Young Adult,The Requiem Red,One,£22.65
+326,Young Adult,Set Me Free,Five,£17.46
+327,Young Adult,The Natural History of Us (The Fine Art of Pretending #2),Three,£45.22
+328,Young Adult,Obsidian (Lux #1),Two,£14.86
+329,Young Adult,Burning,Three,£28.81
+330,Young Adult,A Fierce and Subtle Poison,Four,£28.13
+331,Young Adult,Scarlett Epstein Hates It Here,Five,£43.55
+332,Young Adult,"Nightingale, Sing",One,£38.28
+333,Young Adult,Library of Souls (Miss Peregrine’s Peculiar Children #3),Five,£48.56
+334,Young Adult,Frostbite (Vampire Academy #2),Five,£29.99
+335,Young Adult,Wild Swans,Two,£14.36
+336,Young Adult,Until Friday Night (The Field Party #1),Two,£46.31
+337,Young Adult,This Is Where It Ends,Two,£27.12
+338,Young Adult,The Darkest Lie,Five,£35.35
+339,Young Adult,My Kind of Crazy,One,£40.36
+340,Young Adult,Don't Get Caught,One,£55.35
+341,Young Adult,Catching Jordan (Hundred Oaks),Three,£50.83
+342,Young Adult,Aristotle and Dante Discover the Secrets of the Universe (Aristotle and Dante Discover the Secrets of the Universe #1),Four,£58.14
+343,Young Adult,The Epidemic (The Program 0.6),Five,£14.44
+344,Young Adult,Stars Above (The Lunar Chronicles #4.5),Two,£48.05
+345,Science,The Most Perfect Thing: Inside (and Outside) a Bird's Egg,Four,£42.96
+346,Science,Immunity: How Elie Metchnikoff Changed the Course of Modern Medicine,Five,£57.36
+347,Science,Sorting the Beef from the Bull: The Science of Food Fraud Forensics,Four,£44.74
+348,Science,Tipping Point for Planet Earth: How Close Are We to the Edge?,One,£37.55
+349,Science,"The Fabric of the Cosmos: Space, Time, and the Texture of Reality",One,£55.91
+350,Science,Diary of a Citizen Scientist: Chasing Tiger Beetles and Other New Ways of Engaging the World,One,£28.41
+351,Science,The Origin of Species,Four,£10.01
+352,Science,The Grand Design,Three,£13.76
+353,Science,Peak: Secrets from the New Science of Expertise,Two,£16.28
+354,Science,"The Elegant Universe: Superstrings, Hidden Dimensions, and the Quest for the Ultimate Theory",Four,£13.03
+355,Science,"The Disappearing Spoon: And Other True Tales of Madness, Love, and the History of the World from the Periodic Table of the Elements",Five,£57.35
+356,Science,"Surely You're Joking, Mr. Feynman!: Adventures of a Curious Character",Two,£25.83
+357,Science,Seven Brief Lessons on Physics,Four,£30.60
+358,Science,The Selfish Gene,One,£29.45
+359,Poetry,A Light in the Attic,Three,£51.77
+360,Poetry,The Black Maria,One,£52.15
+361,Poetry,Shakespeare's Sonnets,Four,£20.66
+362,Poetry,Olio,One,£23.88
+363,Poetry,You can't bury them all: Poems,Two,£33.63
+364,Poetry,Slow States of Collapse: Poems,Three,£57.31
+365,Poetry,Untitled Collection: Sabbath Poems 2014,Four,£14.27
+366,Poetry,Poems That Make Grown Women Cry,Four,£14.19
+367,Poetry,Night Sky with Exit Wounds,One,£41.05
+368,Poetry,salt.,Four,£46.78
+369,Poetry,"Quarter Life Poetry: Poems for the Young, Broke and Hangry",Five,£50.89
+370,Poetry,Out of Print: City Lights Spotlight No. 14,Five,£53.64
+371,Poetry,Les Fleurs du Mal,Five,£29.04
+372,Poetry,Howl and Other Poems,Two,£40.45
+373,Poetry,Leave This Song Behind: Teen Poetry at Its Best,Five,£51.17
+374,Poetry,The Collected Poems of W.B. Yeats (The Collected Works of W.B. Yeats #1),Five,£15.42
+375,Poetry,The Crossover,Four,£38.77
+376,Poetry,Booked,Five,£17.49
+377,Poetry,Twenty Love Poems and a Song of Despair,Four,£30.95
+378,Paranormal,"Vampire Knight, Vol. 1 (Vampire Knight #1)",One,£15.40
+379,Art,Wall and Piece,Four,£44.18
+380,Art,Feathers: Displays of Brilliant Plumage,Three,£49.05
+381,Art,Art and Fear: Observations on the Perils (and Rewards) of Artmaking,Four,£48.63
+382,Art,The New Drawing on the Right Side of the Brain,Three,£43.02
+383,Art,History of Beauty,Four,£10.29
+384,Art,The Story of Art,Four,£41.14
+385,Art,The Art Book,Two,£32.34
+386,Art,Ways of Seeing,Five,£39.51
+387,Psychology,The Lucifer Effect: Understanding How Good People Turn Evil,One,£10.40
+388,Psychology,The Golden Condom: And Other Essays on Love Lost and Found,One,£39.43
+389,Psychology,It Didn't Start with You: How Inherited Family Trauma Shapes Who We Are and How to End the Cycle,Three,£56.27
+390,Psychology,An Unquiet Mind: A Memoir of Moods and Madness,Three,£21.30
+391,Psychology,"Thinking, Fast and Slow",One,£21.14
+392,Psychology,Civilization and Its Discontents,Two,£59.95
+393,Psychology,8 Keys to Mental Health Through Exercise,One,£31.04
+394,Autobiography,The Argonauts,Two,£10.93
+395,Autobiography,M Train,One,£27.18
+396,Autobiography,Lab Girl,One,£40.85
+397,Autobiography,Approval Junkie: Adventures in Caring Too Much,Five,£58.81
+398,Autobiography,Running with Scissors,Four,£12.91
+399,Autobiography,Me Talk Pretty One Day,Two,£57.60
+400,Autobiography,Lust & Wonder,Two,£11.87
+401,Autobiography,Life Without a Recipe,Five,£59.04
+402,Autobiography,A Heartbreaking Work of Staggering Genius,Five,£54.29
+403,Parenting,Catastrophic Happiness: Finding Joy in Childhood's Messy Years,Two,£37.35
+404,Adult Fiction,Fifty Shades Freed (Fifty Shades #3),Five,£15.36
+405,Humor,The Long Haul (Diary of a Wimpy Kid #9),One,£44.07
+406,Humor,Old School (Diary of a Wimpy Kid #10),Five,£11.83
+407,Humor,I Know What I'm Doing -- and Other Lies I Tell Myself: Dispatches from a Life Under Construction,Four,£25.98
+408,Humor,"Hyperbole and a Half: Unfortunate Situations, Flawed Coping Mechanisms, Mayhem, and Other Things That Happened",Five,£14.75
+409,Humor,Dress Your Family in Corduroy and Denim,Three,£43.68
+410,Humor,Toddlers Are A**holes: It's Not Your Fault,One,£25.55
+411,Humor,When You Are Engulfed in Flames,Five,£30.89
+412,Humor,Naked,Three,£31.69
+413,Humor,"Lamb: The Gospel According to Biff, Christ's Childhood Pal",Five,£55.50
+414,Humor,Holidays on Ice,Two,£51.07
+415,Horror,Security,Two,£39.25
+416,Horror,Follow You Home,One,£21.36
+417,Horror,The Loney,One,£23.40
+418,Horror,Pet Sematary,Three,£10.56
+419,Horror,Doctor Sleep (The Shining #2),Two,£40.12
+420,Horror,Psycho: Sanitarium (Psycho #1.5),Five,£36.97
+421,Horror,Can You Keep a Secret? (Fear Street Relaunch #4),One,£48.64
+422,Horror,Red Dragon (Hannibal Lecter #1),Three,£23.37
+423,Horror,Dracula the Un-Dead,Five,£35.63
+424,Horror,Night Shift (Night Shift #1-20),Four,£12.75
+425,Horror,Needful Things,Four,£47.51
+426,Horror,Misery,Two,£34.79
+427,Horror,It,Three,£25.01
+428,Horror,'Salem's Lot,Four,£49.56
+429,Horror,The Stand,Two,£57.86
+430,Horror,The Girl with All the Gifts,Three,£49.47
+431,Horror,House of Leaves,One,£54.89
+432,History,Sapiens: A Brief History of Humankind,Five,£54.23
+433,History,"Unbound: How Eight Technologies Made Us Human, Transformed Society, and Brought Our World to the Brink",One,£25.52
+434,History,The Age of Genius: The Seventeenth Century and the Birth of the Modern Mind,One,£19.73
+435,History,"Political Suicide: Missteps, Peccadilloes, Bad Calls, Backroom Hijinx, Sordid Pasts, Rotten Breaks, and Just Plain Dumb Mistakes in the Annals of American Politics",Two,£36.28
+436,History,Thomas Jefferson and the Tripoli Pirates: The Forgotten War That Changed American History,One,£59.64
+437,History,Zealot: The Life and Times of Jesus of Nazareth,Three,£24.70
+438,History,A Distant Mirror: The Calamitous 14th Century,Three,£14.58
+439,History,1491: New Revelations of the Americas Before Columbus,Three,£21.80
+440,History,Brilliant Beacons: A History of the American Lighthouse,Three,£11.45
+441,History,"""Most Blessed of the Patriarchs"": Thomas Jefferson and the Empire of the Imagination",Five,£44.48
+442,History,A Short History of Nearly Everything,Five,£52.40
+443,History,The Rise and Fall of the Third Reich: A History of Nazi Germany,Two,£39.67
+444,History,Catherine the Great: Portrait of a Woman,Four,£58.55
+445,History,The Mathews Men: Seven Brothers and the War Against Hitler's U-boats,Five,£42.91
+446,History,The Hiding Place,Four,£55.91
+447,History,America's War for the Greater Middle East: A Military History,Two,£51.22
+448,History,The Guns of August,Two,£14.54
+449,History,"House of Lost Worlds: Dinosaurs, Dynasties, and the Story of Life on Earth",Two,£43.70
+450,Food and Drink,"Foolproof Preserving: A Guide to Small Batch Jams, Jellies, Pickles, Condiments, and More: A Foolproof Guide to Making Small Batch Jams, Jellies, Pickles, Condiments, and More",Three,£30.52
+451,Food and Drink,"The Pioneer Woman Cooks: Dinnertime: Comfort Classics, Freezer Food, 16-Minute Meals, and Other Delicious Ways to Solve Supper!",One,£56.41
+452,Food and Drink,My Paris Kitchen: Recipes and Stories,Two,£33.37
+453,Food and Drink,"Mama Tried: Traditional Italian Cooking for the Screwed, Crude, Vegan, and Tattooed",Four,£14.02
+454,Food and Drink,"Layered: Baking, Building, and Styling Spectacular Cakes",One,£40.11
+455,Food and Drink,The Nerdy Nummies Cookbook: Sweet Treats for the Geek in All of Us,Five,£37.34
+456,Food and Drink,The Love and Lemons Cookbook: An Apple-to-Zucchini Celebration of Impromptu Cooking,Two,£37.60
+457,Food and Drink,The Cookies & Cups Cookbook: 125+ sweet & savory recipes reminding you to Always Eat Dessert First,One,£41.25
+458,Food and Drink,"Deliciously Ella Every Day: Quick and Easy Recipes for Gluten-Free Snacks, Packed Lunches, and Simple Meals",Three,£42.16
+459,Food and Drink,The Help Yourself Cookbook for Kids: 60 Easy Plant-Based Recipes Kids Can Make to Stay Healthy and Save the Earth,Three,£28.77
+460,Food and Drink,"It's All Easy: Healthy, Delicious Weeknight Meals in under 30 Minutes",One,£19.55
+461,Food and Drink,Barefoot Contessa Back to Basics,One,£28.01
+462,Food and Drink,Barefoot Contessa at Home: Everyday Recipes You'll Make Over and Over Again,Five,£50.62
+463,Food and Drink,My Kitchen Year: 136 Recipes That Saved My Life,Two,£11.53
+464,Food and Drink,Everyday Italian: 125 Simple and Delicious Recipes,Five,£20.10
+465,Food and Drink,"A la Mode: 120 Recipes in 60 Pairings: Pies, Tarts, Cakes, Crisps, and More Topped with Ice Cream, Gelato, Frozen Custard, and More",One,£38.77
+466,Food and Drink,Cravings: Recipes for What You Want to Eat,Three,£20.50
+467,Food and Drink,"The Moosewood Cookbook: Recipes from Moosewood Restaurant, Ithaca, New York",Four,£12.34
+468,Food and Drink,32 Yolks,Two,£53.63
+469,Food and Drink,"Naturally Lean: 125 Nourishing Gluten-Free, Plant-Based Recipes--All Under 300 Calories",Five,£11.38
+470,Christian Fiction,Redeeming Love,Five,£20.47
+471,Christian Fiction,Close to You,Four,£49.46
+472,Christian Fiction,Shadows of the Past (Logan Point #1),Five,£39.67
+473,Christian Fiction,Like Never Before (Walker Family #2),Two,£28.77
+474,Christian Fiction,Counted With the Stars (Out from Egypt #1),Five,£17.97
+475,Christian Fiction,If I Run (If I Run #1),Four,£49.97
+476,Business,The Dirty Little Secrets of Getting Your Dream Job,Four,£33.34
+477,Business,The Third Wave: An Entrepreneur’s Vision of the Future,Five,£12.61
+478,Business,The 10% Entrepreneur: Live Your Startup Dream Without Quitting Your Day Job,Three,£27.55
+479,Business,Shoe Dog: A Memoir by the Creator of NIKE,Two,£23.99
+480,Business,Made to Stick: Why Some Ideas Survive and Others Die,Five,£38.85
+481,Business,Quench Your Own Thirst: Business Lessons Learned Over a Beer or Two,One,£43.14
+482,Business,The Art of Startup Fundraising,Three,£21.00
+483,Business,Born for This: How to Find the Work You Were Meant to Do,Five,£21.59
+484,Business,The E-Myth Revisited: Why Most Small Businesses Don't Work and What to Do About It,One,£36.91
+485,Business,"Rich Dad, Poor Dad",One,£51.74
+486,Business,The Lean Startup: How Today's Entrepreneurs Use Continuous Innovation to Create Radically Successful Businesses,Three,£33.92
+487,Business,Rework,Two,£44.88
+488,Biography,Louisa: The Extraordinary Life of Mrs. Adams,Two,£16.85
+489,Biography,"Setting the World on Fire: The Brief, Astonishing Life of St. Catherine of Siena",Two,£21.15
+490,Biography,The Faith of Christopher Hitchens: The Restless Soul of the World's Most Notorious Atheist,One,£39.55
+491,Biography,Benjamin Franklin: An American Life,Three,£48.19
+492,Biography,The Rise of Theodore Roosevelt (Theodore Roosevelt #1),Three,£42.57
+493,Thriller,In Her Wake,One,£12.84
+494,Thriller,The Elephant Tree,Five,£23.82
+495,Thriller,Behind Closed Doors,Four,£52.22
+496,Thriller,You (You #1),Five,£43.61
+497,Thriller,The Guilty (Will Robie #4),Two,£13.82
+498,Thriller,The 14th Colony (Cotton Malone #11),One,£39.24
+499,Thriller,Give It Back,Two,£18.32
+500,Thriller,Killing Floor (Jack Reacher #1),Four,£31.49
+501,Thriller,The Bone Hunters (Lexy Vaughan & Steven Macaulay #2),Three,£59.71
+502,Thriller,Far From True (Promise Falls Trilogy #2),Two,£34.93
+503,Thriller,The Travelers,One,£15.77
+504,Contemporary,When We Collided,One,£31.77
+505,Contemporary,Someone Like You (The Harrisons #2),Five,£52.79
+506,Contemporary,We Are All Completely Beside Ourselves,One,£24.04
+507,Spirituality,The Four Agreements: A Practical Guide to Personal Freedom,Five,£17.66
+508,Spirituality,The Activist's Tao Te Ching: Ancient Advice for a Modern Revolution,Five,£32.24
+509,Spirituality,Chasing Heaven: What Dying Taught Me About Living,Two,£37.80
+510,Spirituality,If I Gave You God's Phone Number....: Searching for Spirituality in America,One,£20.91
+511,Spirituality,Unreasonable Hope: Finding Faith in the God Who Brings Purpose to Your Pain,Two,£46.33
+512,Spirituality,A New Earth: Awakening to Your Life's Purpose,Five,£55.65
+513,Academic,Logan Kade (Fallen Crest High #5.5),Two,£13.12
+514,Self Help,Online Marketing for Busy Authors: A Step-By-Step Guide,One,£46.35
+515,Self Help,How to Be Miserable: 40 Strategies You Already Use,One,£46.03
+516,Self Help,"Overload: How to Unplug, Unwind, and Unleash Yourself from the Pressure of Stress",Three,£52.15
+517,Self Help,You Are a Badass: How to Stop Doubting Your Greatness and Start Living an Awesome Life,Three,£12.08
+518,Self Help,How to Stop Worrying and Start Living,Five,£46.49
+519,Historical,All the Light We Cannot See,Five,£29.87
+520,Historical,The Girl You Left Behind (The Girl You Left Behind #1),One,£15.79
+521,Christian,(Un)Qualified: How God Uses Broken People to Do Big Things,Five,£54.00
+522,Christian,Crazy Love: Overwhelmed by a Relentless God,Two,£47.72
+523,Christian,Blue Like Jazz: Nonreligious Thoughts on Christian Spirituality,One,£25.77
+524,Suspense,Silence in the Dark (Logan Point #4),Three,£58.33
+525,Short Stories,The Grownup,One,£35.88
+526,Novels,Suzie Snowflake: One beautiful flake (a self-esteem story),Five,£54.81
+527,Health,"The Bulletproof Diet: Lose up to a Pound a Day, Reclaim Energy and Focus, Upgrade Your Life",Three,£49.05
+528,Health,"Eat Fat, Get Thin",Two,£54.07
+529,Health,10-Day Green Smoothie Cleanse: Lose Up to 15 Pounds in 10 Days!,Five,£49.71
+530,Health,The Art and Science of Low Carbohydrate Living,Five,£52.98
+531,Politics,Libertarianism for Beginners,Two,£51.33
+532,Politics,Why the Right Went Wrong: Conservatism--From Goldwater to the Tea Party and Beyond,Four,£52.65
+533,Politics,Equal Is Unfair: America's Misguided Fight Against Income Inequality,One,£56.86
+534,Cultural,Amid the Chaos,One,£36.58
+535,Erotica,Dark Notes,Five,£19.19
+536,Crime,The Long Shadow of Small Ghosts: Murder and Memory in an American City,One,£10.97
